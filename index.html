@@ -1,0 +1,1605 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FNI General Job Fair | မိမိကိုယ်ကို ဆန်းစစ်ခြင်းနှင့် ဌာနအကြံပြုစနစ်</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Noto Sans Myanmar"', 'Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              950: '#081529',
+              900: '#0F2544',
+              800: '#163561',
+              700: '#1E4780',
+              600: '#2563EB',
+              50: '#EFF6FF',
+            },
+            gold: {
+              500: '#D97706',
+              400: '#F59E0B',
+              50: '#FFFBEB',
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Noto Sans Myanmar', 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #F8FAFC;
+      color: #0F172A;
+      line-height: 1.65;
+    }
+    .rating-btn {
+      transition: all 0.16s ease;
+    }
+    .rating-btn:hover {
+      transform: translateY(-1px);
+    }
+    .fade-in {
+      animation: fadeIn 0.28s ease-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #ffffff !important; }
+      .print-break-inside { break-inside: avoid; }
+      .shadow-sm, .shadow-md, .shadow-lg, .shadow-xl { box-shadow: none !important; }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-brand-600 selection:text-white">
+
+  <!-- Top Navigation Bar -->
+  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200 no-print">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <button id="navHomeBtn" type="button" class="flex items-center gap-2.5 text-left group focus:outline-none">
+        <div class="w-9 h-9 rounded-xl bg-brand-900 flex items-center justify-center text-white shadow-sm group-hover:bg-brand-800 transition-colors">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 2L3 7v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-9-5z"/>
+            <path d="M9 12l2 2 4-4"/>
+          </svg>
+        </div>
+        <div>
+          <div class="text-sm font-bold text-brand-900 leading-tight">FNI General အလုပ်အကိုင်ပြပွဲ</div>
+          <div class="text-[11px] font-medium text-slate-500 leading-tight">ကိုယ်ရည်ကိုယ်သွေး ဆန်းစစ်ခြင်းနှင့် ဌာနအကြံပြုစနစ်</div>
+        </div>
+      </button>
+
+      <div class="flex items-center gap-2">
+        <button id="navSampleBtn" type="button" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold text-brand-800 bg-brand-50 hover:bg-blue-100 transition-colors">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+          <span>နမူနာရလဒ်ကြည့်ရန်</span>
+        </button>
+        <button id="navResetBtn" type="button" class="hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition-colors">
+          <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+          <span>ပြန်စမည်</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-10">
+
+    <!-- ==================== VIEW 1: LANDING & SETUP ==================== -->
+    <section id="viewLanding" class="fade-in space-y-8">
+      <!-- Hero Card -->
+      <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-brand-950 via-brand-900 to-brand-800 text-white p-6 sm:p-10 shadow-xl">
+        <div class="absolute -right-16 -top-16 w-64 h-64 rounded-full bg-blue-500/15 blur-2xl pointer-events-none"></div>
+        <div class="absolute -left-12 -bottom-16 w-56 h-56 rounded-full bg-amber-400/15 blur-2xl pointer-events-none"></div>
+
+        <div class="relative z-10 max-w-2xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-xs font-semibold text-amber-300 mb-4">
+            <i data-lucide="compass" class="w-3.5 h-3.5"></i>
+            <span>၃ မိနစ်စာ အလုပ်အကိုင် အဆင်သင့်ဖြစ်မှု ဆန်းစစ်ချက်</span>
+          </div>
+          <h1 class="text-2xl sm:text-3xl font-bold leading-snug">
+            သင့်အားသာချက်များကို ရှာဖွေပြီး အသင့်တော်ဆုံး ဌာနနှင့် အကြံပြုချက်များ ရယူပါ
+          </h1>
+          <p class="mt-3 text-sm sm:text-base text-slate-200 leading-relaxed">
+            နိုင်ငံတကာ HR စံနှုန်းများနှင့်အညီ လုပ်ငန်းခွင်စွမ်းရည် (၆) ရပ်ကို ကိုယ်တိုင်ဆန်းစစ်နိုင်ပါသည်။ ဖြေဆိုပြီးသည်နှင့် ဂရပ်ပုံစံရလဒ်အစီရင်ခံစာ၊ သင့်နှင့်အကိုက်ညီဆုံး ဌာနများနှင့် လက်တွေ့အကြံပြုချက် (၅) ချက်ကို ချက်ချင်းရရှိပြီး သင့် Gmail သို့ ပေးပို့သိမ်းဆည်းနိုင်ပါသည်။
+          </p>
+
+          <div class="mt-6 flex flex-wrap items-center gap-3 text-xs text-slate-200">
+            <span class="inline-flex items-center gap-1.5 bg-white/10 px-3 py-1.5 rounded-lg">
+              <i data-lucide="clock" class="w-3.5 h-3.5 text-amber-300"></i> မေးခွန်း ၁၈ ခု (၃ မိနစ်)
+            </span>
+            <span class="inline-flex items-center gap-1.5 bg-white/10 px-3 py-1.5 rounded-lg">
+              <i data-lucide="building-2" class="w-3.5 h-3.5 text-emerald-300"></i> ကိုက်ညီသော ဌာနအကြံပြုချက်
+            </span>
+            <span class="inline-flex items-center gap-1.5 bg-white/10 px-3 py-1.5 rounded-lg">
+              <i data-lucide="mail" class="w-3.5 h-3.5 text-sky-300"></i> Gmail သို့ ရလဒ်ပေးပို့နိုင်ခြင်း
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Setup Form Card -->
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 pb-5 border-b border-slate-100">
+          <div>
+            <h2 class="text-lg font-bold text-slate-900">သင့်အချက်အလက်များ ဖြည့်သွင်းပါ</h2>
+            <p class="text-xs sm:text-sm text-slate-500 mt-0.5">ဖြေဆိုပြီးပါက ရလဒ်အစီရင်ခံစာကို သင့် Gmail လိပ်စာသို့ ပေးပို့နိုင်ရန် ဖြည့်သွင်းပေးပါ။</p>
+          </div>
+          <span class="text-xs font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full self-start sm:self-center">အခမဲ့ ဆန်းစစ်နိုင်သည်</span>
+        </div>
+
+        <form id="setupForm" class="mt-6 space-y-6">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="candidateName" class="block text-xs font-bold text-slate-700 mb-2">
+                အမည် (Name) <span class="text-rose-500">*</span>
+              </label>
+              <input
+                id="candidateName"
+                type="text"
+                required
+                maxlength="60"
+                placeholder="ဥပမာ - ဆုမြတ်နိုး"
+                class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-600 focus:border-brand-600"
+              />
+            </div>
+
+            <div>
+              <label for="candidateEmail" class="block text-xs font-bold text-slate-700 mb-2">
+                Gmail လိပ်စာ (ရလဒ်ပေးပို့ရန်) <span class="text-rose-500">*</span>
+              </label>
+              <div class="relative">
+                <span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400">
+                  <i data-lucide="mail" class="w-4 h-4"></i>
+                </span>
+                <input
+                  id="candidateEmail"
+                  type="email"
+                  required
+                  maxlength="100"
+                  placeholder="yourname@gmail.com"
+                  class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-300 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-600 focus:border-brand-600"
+                />
+              </div>
+              <p class="mt-1 text-[11px] text-slate-500">ဆန်းစစ်မှုပြီးဆုံးသည်နှင့် သင့်ရလဒ်ကို ဤ Gmail သို့ ပေးပို့နိုင်ပါမည်။</p>
+            </div>
+          </div>
+
+          <div>
+            <label for="careerStage" class="block text-xs font-bold text-slate-700 mb-2">
+              လက်ရှိ လုပ်ငန်းအတွေ့အကြုံ အဆင့် (Career Stage)
+            </label>
+            <select
+              id="careerStage"
+              class="w-full sm:w-1/2 px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-slate-900 bg-white focus:outline-none focus:ring-2 focus:ring-brand-600 focus:border-brand-600"
+            >
+              <option value="fresh">ဘွဲ့ရခါစ / အတွေ့အကြုံသစ် (၀ - ၁ နှစ်)</option>
+              <option value="early" selected>လုပ်ငန်းအတွေ့အကြုံ (၁ - ၃ နှစ်)</option>
+              <option value="experienced">အတွေ့အကြုံရင့် ဝန်ထမ်း / ဦးဆောင်သူ (၄ နှစ်နှင့်အထက်)</option>
+              <option value="switcher">လုပ်ငန်းနယ်ပယ် ပြောင်းလဲလျှောက်ထားသူ</option>
+            </select>
+          </div>
+
+          <div class="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+            <button
+              type="submit"
+              class="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-brand-900 hover:bg-brand-800 text-white font-semibold text-sm shadow-md transition-all"
+            >
+              <span>စတင်ဖြေဆိုမည်</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </button>
+            <button
+              id="landingSampleBtn"
+              type="button"
+              class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold text-sm transition-colors"
+            >
+              <i data-lucide="eye" class="w-4 h-4"></i>
+              <span>နမူနာရလဒ် ကြည့်ရှုရန်</span>
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- 6 Dimensions Preview Strip -->
+      <div>
+        <h3 class="text-xs font-bold text-slate-500 mb-3">ဆန်းစစ်မည့် လုပ်ငန်းခွင်စွမ်းရည် (၆) ရပ်</h3>
+        <div id="landingDimensionsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 2: ASSESSMENT ==================== -->
+    <section id="viewAssessment" class="hidden fade-in space-y-6">
+      <!-- Sticky Progress Header -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm">
+        <div class="flex items-center justify-between gap-4 mb-2.5">
+          <div>
+            <span id="stepCounterBadge" class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-brand-50 text-brand-800">
+              အပိုင်း ၁ / ၆
+            </span>
+            <h2 id="currentDimTitle" class="text-base sm:text-lg font-bold text-slate-900 mt-1"></h2>
+          </div>
+          <div class="text-right">
+            <div id="progressPercentText" class="text-lg font-bold text-brand-900">0%</div>
+            <div class="text-[11px] text-slate-500">ပြီးစီးမှု</div>
+          </div>
+        </div>
+        <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+          <div id="progressBarFill" class="h-full bg-brand-600 rounded-full transition-all duration-300" style="width: 0%"></div>
+        </div>
+        <div id="stepDots" class="mt-3 flex items-center gap-1.5"></div>
+      </div>
+
+      <!-- Rating Scale Legend -->
+      <div class="bg-slate-100/80 border border-slate-200/80 rounded-xl px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600">
+        <span class="font-bold text-slate-800">အမှတ်ပေးစနစ် -</span>
+        <span><strong>၁</strong> စတင်လေ့လာဆဲ</span>
+        <span><strong>၂</strong> တိုးတက်နေဆဲ</span>
+        <span><strong>၃</strong> အသင့်အတင့်ကျွမ်းကျင်</span>
+        <span><strong>၄</strong> ကောင်းစွာကျွမ်းကျင်</span>
+        <span><strong>၅</strong> အထူးကျွမ်းကျင်</span>
+      </div>
+
+      <!-- Questions Container -->
+      <div id="questionsContainer" class="space-y-4"></div>
+
+      <!-- Navigation Controls -->
+      <div class="flex items-center justify-between gap-3 pt-2">
+        <button
+          id="prevStepBtn"
+          type="button"
+          class="inline-flex items-center gap-2 px-4 py-3 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-700 font-semibold text-sm transition-colors"
+        >
+          <i data-lucide="arrow-left" class="w-4 h-4"></i>
+          <span>နောက်သို့</span>
+        </button>
+
+        <button
+          id="nextStepBtn"
+          type="button"
+          class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-brand-900 hover:bg-brand-800 text-white font-semibold text-sm shadow-sm transition-all"
+        >
+          <span id="nextStepLabel">နောက်အပိုင်းသို့</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 3: VISUAL REPORT & RECOMMENDATIONS ==================== -->
+    <section id="viewReport" class="hidden fade-in space-y-6">
+
+      <!-- Gmail Delivery Banner -->
+      <div class="bg-white rounded-2xl border-2 border-brand-600/25 p-4 sm:p-5 shadow-sm no-print">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="flex items-start gap-3">
+            <div class="w-10 h-10 rounded-xl bg-brand-50 text-brand-700 flex items-center justify-center shrink-0">
+              <i data-lucide="mail-check" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <div class="flex flex-wrap items-center gap-2">
+                <h2 class="text-sm sm:text-base font-bold text-slate-900">သင့်ရလဒ်ကို Gmail သို့ ပေးပို့သိမ်းဆည်းပါ</h2>
+                <span id="emailDeliveryBadge" class="hidden px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800"></span>
+              </div>
+              <p class="text-xs text-slate-600 mt-0.5">
+                လက်ခံမည့် Gmail - <strong id="reportEmailDisplay" class="text-brand-900"></strong>
+              </p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="sendGmailBtn" type="button" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-bold shadow-sm transition-colors">
+              <i data-lucide="send" class="w-3.5 h-3.5"></i>
+              <span>Gmail သို့ ပေးပို့မည်</span>
+            </button>
+            <button id="copyReportBtn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold transition-colors">
+              <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+              <span>ကူးယူမည်</span>
+            </button>
+            <button id="printReportBtn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-brand-900 hover:bg-brand-800 text-white text-xs font-semibold transition-colors">
+              <i data-lucide="printer" class="w-3.5 h-3.5"></i>
+              <span>PDF သိမ်းမည်</span>
+            </button>
+            <button id="retakeBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-2.5 rounded-xl border border-slate-300 hover:bg-slate-50 text-slate-700 text-xs font-semibold transition-colors">
+              <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>
+              <span>ပြန်ဖြေမည်</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Executive Summary Banner -->
+      <div class="rounded-3xl bg-gradient-to-br from-brand-950 via-brand-900 to-brand-800 text-white p-6 sm:p-8 shadow-lg print-break-inside">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div class="space-y-2.5 max-w-2xl">
+            <div class="flex flex-wrap items-center gap-2 text-xs">
+              <span id="reportStageBadge" class="px-3 py-1 rounded-full bg-white/15 font-semibold text-amber-300"></span>
+              <span id="reportDateText" class="text-slate-300"></span>
+            </div>
+            <h1 id="reportCandidateTitle" class="text-2xl sm:text-3xl font-bold leading-snug"></h1>
+            <div class="flex flex-wrap items-center gap-2 pt-1">
+              <span class="text-xs text-slate-300 font-semibold">သင့်ကိုယ်ရည်ကိုယ်သွေး ပုံစံ -</span>
+              <span id="reportArchetypeBadge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-emerald-500/20 border border-emerald-400/30 text-emerald-200 text-xs font-bold"></span>
+            </div>
+            <p id="reportExecutiveSummary" class="text-sm text-slate-200 leading-relaxed pt-1"></p>
+          </div>
+
+          <!-- Score Gauge Box -->
+          <div class="shrink-0 bg-white/10 border border-white/15 rounded-2xl p-5 text-center min-w-[180px]">
+            <div class="text-xs font-semibold text-slate-300">စုစုပေါင်း အဆင်သင့်ဖြစ်မှု</div>
+            <div class="mt-1 flex items-baseline justify-center gap-1">
+              <span id="reportOverallScore" class="text-5xl font-bold text-white">0</span>
+              <span class="text-lg font-bold text-amber-300">%</span>
+            </div>
+            <div id="reportTierBadge" class="mt-2 inline-block px-3 py-1 rounded-full text-xs font-bold bg-amber-400 text-brand-950"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RECOMMENDED DEPARTMENTS SECTION -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm print-break-inside">
+        <div class="flex items-center gap-2.5 mb-5">
+          <div class="w-9 h-9 rounded-xl bg-brand-900 text-white flex items-center justify-center shrink-0">
+            <i data-lucide="building-2" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h3 class="text-base sm:text-lg font-bold text-slate-900">သင့်ရလဒ်နှင့် အကိုက်ညီဆုံး ဌာနများ (Recommended Departments)</h3>
+            <p class="text-xs text-slate-500">သင့်စွမ်းရည်ရမှတ် (၆) ရပ်အပေါ် အခြေခံ၍ FNI General ရှိ သင့်တော်သော ဌာနများကို တွက်ချက်အကြံပြုထားပါသည်</p>
+          </div>
+        </div>
+        <div id="recommendedDeptsGrid" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+      </div>
+
+      <!-- Charts Row -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- Radar Chart -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm print-break-inside">
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <div>
+              <h3 class="text-base font-bold text-slate-900">စွမ်းရည် (၆) ရပ် ဂရပ်ပုံစံ (Competency Radar)</h3>
+              <p class="text-xs text-slate-500">သင့်ရမှတ်နှင့် လုပ်ငန်းခွင်စံနှုန်း (၇၅%) နှိုင်းယှဉ်ချက်</p>
+            </div>
+            <span class="p-2 rounded-lg bg-brand-50 text-brand-800">
+              <i data-lucide="radar" class="w-4 h-4"></i>
+            </span>
+          </div>
+          <div class="relative h-72 w-full">
+            <canvas id="radarChart"></canvas>
+          </div>
+        </div>
+
+        <!-- Bar Chart -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm print-break-inside">
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <div>
+              <h3 class="text-base font-bold text-slate-900">ကဏ္ဍအလိုက် ရမှတ်အဆင့်စီမှု</h3>
+              <p class="text-xs text-slate-500">အားသာဆုံးမှ ပိုမိုတိုးတက်ရန်လိုအပ်သော ကဏ္ဍအထိ</p>
+            </div>
+            <span class="p-2 rounded-lg bg-emerald-50 text-emerald-700">
+              <i data-lucide="bar-chart-horizontal" class="w-4 h-4"></i>
+            </span>
+          </div>
+          <div class="relative h-72 w-full">
+            <canvas id="barChart"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- Strengths & Priority Growth Areas -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-white rounded-2xl border border-emerald-200/80 p-5 sm:p-6 shadow-sm print-break-inside">
+          <div class="flex items-center gap-2.5 mb-4">
+            <div class="w-8 h-8 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center">
+              <i data-lucide="award" class="w-4 h-4"></i>
+            </div>
+            <div>
+              <h3 class="text-base font-bold text-slate-900">သင့်အဓိက အားသာချက် (၂) ခု</h3>
+              <p class="text-xs text-slate-500">အင်တာဗျူးတွင် ထင်ရှားစွာ ပြောပြသင့်သော အချက်များ</p>
+            </div>
+          </div>
+          <div id="strengthsList" class="space-y-3.5"></div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-amber-200/80 p-5 sm:p-6 shadow-sm print-break-inside">
+          <div class="flex items-center gap-2.5 mb-4">
+            <div class="w-8 h-8 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center">
+              <i data-lucide="trending-up" class="w-4 h-4"></i>
+            </div>
+            <div>
+              <h3 class="text-base font-bold text-slate-900">ဦးစားပေး တိုးတက်စေသင့်သော ကဏ္ဍ (၂) ခု</h3>
+              <p class="text-xs text-slate-500">အမြန်ဆုံး အကျိုးသက်ရောက်မှုရှိမည့် စွမ်းရည်များ</p>
+            </div>
+          </div>
+          <div id="growthList" class="space-y-3.5"></div>
+        </div>
+      </div>
+
+      <!-- 5 PERSONALIZED SUGGESTIONS -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm print-break-inside">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-slate-100">
+          <div class="flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-xl bg-amber-500 text-white flex items-center justify-center shrink-0">
+              <i data-lucide="lightbulb" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="text-base sm:text-lg font-bold text-slate-900">သင့်အတွက် အကြံပြုချက် (၅) ချက် (Action Suggestions)</h3>
+              <p class="text-xs text-slate-500">သင့်ရလဒ်အပေါ် အခြေခံ၍ ချက်ချင်းလက်တွေ့လုပ်ဆောင်နိုင်သော အချက်များ</p>
+            </div>
+          </div>
+          <div class="px-3 py-1.5 rounded-xl bg-emerald-50 border border-emerald-200 text-xs font-bold text-emerald-800 self-start sm:self-center">
+            ပြီးစီးမှု - <span id="actionCompletedCount">0</span> / <span id="actionTotalCount">5</span>
+          </div>
+        </div>
+        <div id="suggestionsContainer" class="mt-4 space-y-3"></div>
+      </div>
+
+      <!-- Detailed Competency Score Table -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm print-break-inside">
+        <h3 class="text-base font-bold text-slate-900 mb-3">အသေးစိတ် ရမှတ်ဇယား</h3>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-xs sm:text-sm">
+            <thead>
+              <tr class="border-b border-slate-200 text-slate-500 text-xs">
+                <th class="py-2.5 pr-4 font-semibold">စွမ်းရည်ကဏ္ဍ</th>
+                <th class="py-2.5 px-3 font-semibold text-center">သင့်ရမှတ်</th>
+                <th class="py-2.5 px-3 font-semibold text-center">စံနှုန်း</th>
+                <th class="py-2.5 pl-3 font-semibold">အဆင့်သတ်မှတ်ချက်</th>
+              </tr>
+            </thead>
+            <tbody id="scorecardTableBody" class="divide-y divide-slate-100"></tbody>
+          </table>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 bg-white py-5 mt-8 no-print">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+      <div>First National Insurance (General) Co., Ltd. &bull; HR Development &amp; Talent Acquisition</div>
+      <button id="openHrSetupBtn" type="button" class="inline-flex items-center gap-1.5 text-slate-500 hover:text-brand-800 font-medium transition-colors">
+        <i data-lucide="settings" class="w-3.5 h-3.5"></i>
+        <span>HR Auto-Email စနစ် ချိတ်ဆက်ရန်</span>
+      </button>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden max-w-sm bg-slate-900 text-white text-xs sm:text-sm font-medium px-4 py-3 rounded-xl shadow-xl flex items-center gap-2.5">
+    <i id="toastIcon" data-lucide="info" class="w-4 h-4 text-amber-400 shrink-0"></i>
+    <span id="toastMessage"></span>
+  </div>
+
+  <!-- Confirmation Modal (Reset) -->
+  <div id="confirmModal" class="fixed inset-0 z-50 hidden bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-sm w-full p-6 shadow-2xl border border-slate-200 space-y-4">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center shrink-0">
+          <i data-lucide="rotate-ccw" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-slate-900">အစမှ ပြန်လည်ဖြေဆိုမလား?</h3>
+          <p class="text-xs text-slate-500 mt-0.5">လက်ရှိဖြေဆိုထားသော အချက်အလက်များကို ရှင်းလင်းပါမည်။</p>
+        </div>
+      </div>
+      <div class="flex items-center justify-end gap-2 pt-2">
+        <button id="modalCancelBtn" type="button" class="px-4 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:bg-slate-100 transition-colors">မလုပ်ပါ</button>
+        <button id="modalConfirmBtn" type="button" class="px-4 py-2 rounded-xl text-xs font-semibold bg-brand-900 hover:bg-brand-800 text-white transition-colors">ပြန်စမည်</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- HR Auto-Email Webhook Setup Modal -->
+  <div id="hrSetupModal" class="fixed inset-0 z-50 hidden bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-6 shadow-2xl border border-slate-200 space-y-4 max-h-[90vh] overflow-y-auto">
+      <div class="flex items-start justify-between gap-3">
+        <div>
+          <h3 class="text-base font-bold text-slate-900">HR Auto-Email နှင့် Sheet ချိတ်ဆက်မှု</h3>
+          <p class="text-xs text-slate-500 mt-1">
+            Google Apps Script Web App URL ကို ထည့်သွင်းသိမ်းဆည်းပါ။
+          </p>
+        </div>
+        <button id="closeHrModalBtn" type="button" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <div>
+        <label for="webhookUrlInput" class="block text-xs font-bold text-slate-700 mb-1.5">Google Apps Script Web App URL</label>
+        <input
+          id="webhookUrlInput"
+          type="url"
+          placeholder="https://script.google.com/macros/s/.../exec"
+          class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-600"
+        />
+      </div>
+
+      <div class="flex items-center justify-end gap-2 pt-1">
+        <button id="clearWebhookBtn" type="button" class="px-3.5 py-2 rounded-xl text-xs font-semibold text-rose-600 hover:bg-rose-50 transition-colors">ဖယ်ရှားမည်</button>
+        <button id="saveWebhookBtn" type="button" class="px-4 py-2 rounded-xl text-xs font-semibold bg-brand-900 hover:bg-brand-800 text-white transition-colors">သိမ်းဆည်းမည်</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ==================== CONFIGURATION & DATA ====================
+    const STORAGE_KEY = 'fni_jobfair_mm_v2';
+    const WEBHOOK_STORAGE_KEY = 'fni_jobfair_webhook_url';
+
+    // 👇👇👇 သင့် Google Apps Script Web App URL ကို အောက်ပါ 'YOUR_WEB_APP_URL_HERE' နေရာတွင် အစားထိုးပါ 👇👇👇
+    const DEFAULT_WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbyb-a_vfDA8mGwMEg2PnbEWGSPQjDdMza7kf1TDzAZghnhZnAT26whIMsXWPUxHDvEz/exec';
+
+    const STAGE_LABELS = {
+      fresh: 'ဘွဲ့ရခါစ / အတွေ့အကြုံသစ် (၀-၁ နှစ်)',
+      early: 'လုပ်ငန်းအတွေ့အကြုံ (၁-၃ နှစ်)',
+      experienced: 'အတွေ့အကြုံရင့် ဝန်ထမ်း (၄ နှစ်+)',
+      switcher: 'နယ်ပယ်ပြောင်းလဲ လျှောက်ထားသူ'
+    };
+
+    const RATING_LABELS = {
+      1: 'စတင်လေ့လာဆဲ',
+      2: 'တိုးတက်နေဆဲ',
+      3: 'အသင့်အတင့်',
+      4: 'ကျွမ်းကျင်',
+      5: 'အထူးကျွမ်းကျင်'
+    };
+
+    const BENCHMARK_TARGET = 75;
+
+    const DIMENSIONS = [
+      {
+        id: 'comm',
+        name: 'ဆက်သွယ်ပြောဆိုမှုနှင့် တင်ပြနိုင်စွမ်း (Communication)',
+        short: 'ဆက်သွယ်ပြောဆိုမှု',
+        icon: 'message-square',
+        desc: 'ရှင်းလင်းစွာ ပြောဆိုတင်ပြနိုင်မှု၊ နားထောင်နိုင်စွမ်းနှင့် ပရော်ဖက်ရှင်နယ် ရေးသားနိုင်မှု။',
+        questions: [
+          'မိမိ၏ အတွေ့အကြုံ၊ အားသာချက်နှင့် အသက်မွေးဝမ်းကျောင်း ရည်မှန်းချက်ကို ၁ မိနစ်အတွင်း ရှင်းလင်းစွာ မိတ်ဆက်ပြောပြနိုင်သည်။',
+          'အထက်လူကြီး၊ လုပ်ဖော်ကိုင်ဖက် သို့မဟုတ် ဖောက်သည်များနှင့် ဆွေးနွေးရာတွင် သေချာနားထောင်ပြီး နားလည်မှုမှန်ကန်စေရန် ပြန်လည်အတည်ပြုလေ့ရှိသည်။',
+          'လုပ်ငန်းသုံး အီးမေးလ်၊ မက်ဆေ့ချ်နှင့် အစီရင်ခံစာများကို ရှင်းလင်းသပ်ရပ်စွာ ရေးသားနိုင်သည်။'
+        ],
+        strengthPitch: 'အင်တာဗျူးတွင် မိမိ၏အောင်မြင်မှုတစ်ခုကို စက္ကန့် ၄၅ ခန့်ဖြင့် တိုတိုရှင်းရှင်း တင်ပြပြီး မေးခွန်းကောင်းတစ်ခု ပြန်မေးခြင်းဖြင့် ယုံကြည်မှုကို ပြသပါ။',
+        growthAdvice: 'အကြောင်းအရာတစ်ခုကို ပြောဆိုရာတွင် (အဓိကအချက် → အကြောင်းပြချက် → ဥပမာ) ဟူ၍ အဆင့်လိုက် ရှင်းလင်းပြောဆိုသည့် အလေ့အကျင့်ကို လေ့ကျင့်ပါ။',
+        suggestions: [
+          'အင်တာဗျူးမဝင်မီ မိမိကိုယ်ကို မိတ်ဆက်သည့် စက္ကန့် ၄၅ စာ စာသားကို ဖုန်းဖြင့် အသံသွင်းပြီး ၂ ကြိမ် လေ့ကျင့်ပါ။',
+          'လုပ်ငန်းသုံး Email နှင့် အစီရင်ခံစာများကို တိုတိုတုတ်တုတ်နှင့် အချက်အလက်ပြည့်စုံစွာ ရေးသားနိုင်ရန် ပုံစံနမူနာ (Template) များ ပြင်ဆင်လေ့ကျင့်ပါ။'
+        ]
+      },
+      {
+        id: 'prob',
+        name: 'ပြဿနာဖြေရှင်းမှုနှင့် ခွဲခြမ်းစိတ်ဖြာနိုင်စွမ်း (Problem Solving)',
+        short: 'ပြဿနာဖြေရှင်းမှု',
+        icon: 'lightbulb',
+        desc: 'အခက်အခဲများကို အဆင့်လိုက်ခွဲခြမ်းစိတ်ဖြာခြင်းနှင့် အချက်အလက်အခြေပြု ဆုံးဖြတ်ခြင်း။',
+        questions: [
+          'မရင်းနှီးသော အလုပ် သို့မဟုတ် အခက်အခဲတစ်ခု ကြုံလာပါက သူများပြောမှလုပ်ခြင်းမဟုတ်ဘဲ အဆင့်လိုက်ခွဲခြမ်း၍ ကိုယ်တိုင်စတင်ဖြေရှင်းနိုင်သည်။',
+          'လုပ်ငန်းပြဿနာတစ်ခုကို အဖြေရှာရာတွင် ထင်မြင်ချက်ထက် အချက်အလက်၊ ကိန်းဂဏန်းနှင့် အရင်းခံအကြောင်းရင်း (Root Cause) ကို အရင်စစ်ဆေးလေ့ရှိသည်။',
+          'အစီအစဉ်မအောင်မြင်ခြင်း သို့မဟုတ် အမှားဖြစ်ပွားပါက အဘယ်ကြောင့်ဖြစ်ရသည်ကို ဆန်းစစ်ပြီး နည်းလမ်းသစ်ဖြင့် အမြန်ပြင်ဆင်နိုင်သည်။'
+        ],
+        strengthPitch: 'ယခင်အလုပ် သို့မဟုတ် ကျောင်းပရောဂျက်တွင် ကြုံခဲ့ရသည့် အခက်အခဲတစ်ခုကို မည်သို့စနစ်တကျ ဖြေရှင်းခဲ့ကြောင်း ကိန်းဂဏန်းရလဒ်ဖြင့် ပြောပြပါ။',
+        growthAdvice: 'ပြဿနာတိုင်းတွင် "အရင်းခံအကြောင်းရင်းက ဘာလဲ၊ ရွေးချယ်စရာ ၂-၃ ခုက ဘာလဲ" ဟု စနစ်တကျ တွေးခေါ်သည့် အလေ့အကျင့်ကို တည်ဆောက်ပါ။',
+        suggestions: [
+          'မိမိဖြေရှင်းခဲ့ဖူးသော အခက်အခဲတစ်ခုကို STAR နည်းလမ်း (အခြေအနေ၊ တာဝန်၊ လုပ်ဆောင်ချက်၊ ရလဒ်) ဖြင့် စာရွက်ပေါ်တွင် ရေးမှတ်လေ့ကျင့်ပါ။',
+          'လုပ်ငန်းပြဿနာများကို အရင်းခံရှာဖွေသည့် "5 Whys" နည်းစနစ်ကို လေ့လာပြီး မိမိနေ့စဉ်အလုပ်များတွင် စတင်အသုံးချပါ။'
+        ]
+      },
+      {
+        id: 'team',
+        name: 'အဖွဲ့အစည်းပူးပေါင်းမှုနှင့် စိတ်ခံစားမှုထိန်းချုပ်နိုင်စွမ်း (Teamwork & EQ)',
+        short: 'ပူးပေါင်းဆောင်ရွက်မှု',
+        icon: 'users',
+        desc: 'မတူညီသူများနှင့် ညှိနှိုင်းလုပ်ကိုင်နိုင်ခြင်း၊ ဝေဖန်အကြံပြုချက် လက်ခံနိုင်ခြင်း။',
+        questions: [
+          'လုပ်ပုံကိုင်ပုံနှင့် အမြင်မတူညီသော လုပ်ဖော်ကိုင်ဖက်များနှင့် ချောမွေ့စွာ ပူးပေါင်းဆောင်ရွက်နိုင်သည်။',
+          'အပြုသဘောဆောင်သော ဝေဖန်အကြံပြုချက် (Feedback) များရရှိပါက စိတ်တည်ငြိမ်စွာ နားထောင်ပြီး လက်တွေ့ပြုပြင်နိုင်သည်။',
+          'အချိန်ကန့်သတ်ချက် (Deadline) များပြီး ဖိအားများချိန်တွင် စိတ်တည်ငြိမ်စွာ ထိန်းသိမ်း၍ အဖွဲ့နှင့်အတူ ပန်းတိုင်ရောက်အောင် လုပ်ဆောင်နိုင်သည်။'
+        ],
+        strengthPitch: 'အဖွဲ့အတွင်း အမြင်ကွဲလွဲမှု သို့မဟုတ် အရေးပေါ်အလုပ်များချိန်တွင် အားလုံးညီညွတ်စွာ ပြီးမြောက်အောင် ကူညီနိုင်ခဲ့သည့် ဥပမာကို မျှဝေပါ။',
+        growthAdvice: 'လုပ်ဖော်ကိုင်ဖက်များထံမှ အကြံပြုချက်ကို စောစီးစွာ တောင်းခံခြင်းနှင့် ပွင့်လင်းစွာ ညှိနှိုင်းခြင်းကို ပိုမိုလေ့ကျင့်ပါ။',
+        suggestions: [
+          'ယုံကြည်ရသော မိတ်ဆွေ သို့မဟုတ် လုပ်ဖော်ကိုင်ဖက် ၂ ဦးထံမှ မိမိ၏ အဖွဲ့အစည်းပူးပေါင်းမှု အားနည်းချက်တစ်ခုကို မေးမြန်းပြီး ပြုပြင်ပါ။',
+          'ဖိအားများသည့်အချိန်တွင် စိတ်တည်ငြိမ်စွာ တုံ့ပြန်နိုင်ရန် အလုပ်ဦးစားပေးစာရင်း (Priority List) ဆွဲသည့် အလေ့အကျင့်ကို နေ့စဉ်လုပ်ဆောင်ပါ။'
+        ]
+      },
+      {
+        id: 'digital',
+        name: 'ဒစ်ဂျစ်တယ်နှင့် နည်းပညာကျွမ်းကျင်မှု (Digital Fluency)',
+        short: 'ဒစ်ဂျစ်တယ်ကျွမ်းကျင်မှု',
+        icon: 'laptop',
+        desc: 'Excel/Sheets၊ ရုံးသုံးဆော့ဖ်ဝဲများနှင့် နည်းပညာအသစ်များကို အမြန်သင်ယူနိုင်စွမ်း။',
+        questions: [
+          'Excel သို့မဟုတ် Google Sheets တွင် အချက်အလက်များ စနစ်တကျစီစဉ်ခြင်း၊ Formula နှင့် ဇယား/ဂရပ်များ ဖန်တီးခြင်းကို ယုံကြည်မှုရှိစွာ လုပ်နိုင်သည်။',
+          'လုပ်ငန်းသုံး ဆော့ဖ်ဝဲအသစ်များ၊ ဒစ်ဂျစ်တယ်စနစ်များနှင့် AI အထောက်အကူပြုကိရိယာများကို ကိုယ်တိုင်အမြန်လေ့လာ အသုံးပြုနိုင်သည်။',
+          'ဖိုင်များ၊ အလုပ်တာဝန်များနှင့် အချိန်ဇယားများကို ဒစ်ဂျစ်တယ်ကိရိယာများသုံး၍ စနစ်တကျ သိမ်းဆည်းစီမံနိုင်သည်။'
+        ],
+        strengthPitch: 'မိမိကျွမ်းကျင်သော ဆော့ဖ်ဝဲများ (ဥပမာ - Excel PivotTable, Reporting, ERP, AI tools) ဖြင့် အလုပ်ချိန်သက်သာအောင် မည်သို့လုပ်နိုင်ကြောင်း ပြောပြပါ။',
+        growthAdvice: 'Excel/Google Sheets နှင့် လုပ်ငန်းသုံး ဒစ်ဂျစ်တယ်ကိရိယာများကို လက်တွေ့ပိုမိုကျွမ်းကျင်အောင် လေ့ကျင့်ခြင်းသည် မည်သည့်ဌာနတွင်မဆို အားသာချက်ကြီးဖြစ်စေပါသည်။',
+        suggestions: [
+          'Excel/Google Sheets ၏ အဓိက Formula များ (VLOOKUP/XLOOKUP, IF, PivotTable) ကို အွန်လိုင်းသင်ခန်းစာဖြင့် ၁ ပတ်အတွင်း လက်တွေ့လေ့ကျင့်ပါ။',
+          'မိမိ၏ CV တွင် ကျွမ်းကျင်သော ကွန်ပျူတာနှင့် ဒစ်ဂျစ်တယ်ကိရိယာ (Skills) များကို သီးသန့်ကဏ္ဍတစ်ခုဖြင့် ရှင်းလင်းစွာ ဖော်ပြထားပါ။'
+        ]
+      },
+      {
+        id: 'cust',
+        name: 'ဖောက်သည်ဗဟိုပြုမှုနှင့် စီးပွားရေးအမြင် (Customer Focus)',
+        short: 'ဖောက်သည်ဗဟိုပြုမှု',
+        icon: 'target',
+        desc: 'ဖောက်သည်လိုအပ်ချက်ကို နားလည်ခြင်း၊ တာဝန်ယူမှုရှိခြင်းနှင့် ဝန်ဆောင်မှုအရည်အသွေး။',
+        questions: [
+          'ဖောက်သည် (သို့မဟုတ် အခြားဌာနမှ လုပ်ဖော်ကိုင်ဖက်) ၏ အမှန်တကယ်လိုအပ်ချက်ကို ကြိုတင်တွေးတော၍ ကူညီပေးလေ့ရှိသည်။',
+          'ဖောက်သည်ထံမှ ပြဿနာ သို့မဟုတ် မကျေနပ်ချက်တစ်ခု ကြုံလာပါက သူများအပေါ်လွှဲချခြင်းမပြုဘဲ အဆုံးထိ တာဝန်ယူဖြေရှင်းပေးနိုင်သည်။',
+          'မိမိနေ့စဉ်လုပ်ဆောင်သော အလုပ်သည် ကုမ္ပဏီ၏ ဝန်ဆောင်မှုအရည်အသွေး၊ ဝင်ငွေနှင့် ဂုဏ်သိက္ခာအပေါ် မည်သို့အကျိုးသက်ရောက်ကြောင်း နားလည်သည်။'
+        ],
+        strengthPitch: 'ဖောက်သည် သို့မဟုတ် လုပ်ဖော်ကိုင်ဖက်တစ်ဦး၏ အခက်အခဲကို စိတ်ရှည်စွာ တာဝန်ယူဖြေရှင်းပေးပြီး ယုံကြည်မှုရခဲ့သည့် အတွေ့အကြုံကို ပြောပြပါ။',
+        growthAdvice: 'လျှောက်ထားလိုသော ကုမ္ပဏီ၏ ဝန်ဆောင်မှုများနှင့် ဖောက်သည်များ၏ လိုအပ်ချက်ကို ကြိုတင်လေ့လာထားခြင်းက သင့်ကို ပိုမိုထင်ပေါ်စေပါမည်။',
+        suggestions: [
+          'အလုပ်အကိုင်ပြပွဲရှိ ကုမ္ပဏီများ၏ အဓိကဝန်ဆောင်မှုများ (ဥပမာ - အထွေထွေအာမခံ ထုတ်ကုန်များ) ကို Booth သို့မသွားမီ ၂ မိနစ်ခန့် ကြိုတင်လေ့လာပါ။',
+          'ဝန်ဆောင်မှုကောင်းမွန်စေရန် ဖောက်သည်၏အမြင်မှ တွေးတောဖြေရှင်းသည့် ဖြစ်ရပ်နမူနာ (Case Example) ၂ ခုကို အင်တာဗျူးအတွက် ပြင်ဆင်ထားပါ။'
+        ]
+      },
+      {
+        id: 'career',
+        name: 'အလုပ်အကိုင် အဆင်သင့်ဖြစ်မှုနှင့် အင်တာဗျူးစွမ်းရည် (Career Readiness)',
+        short: 'အင်တာဗျူးအဆင်သင့်ဖြစ်မှု',
+        icon: 'briefcase',
+        desc: 'CV ပြည့်စုံသပ်ရပ်မှု၊ အင်တာဗျူးဖြေဆိုနိုင်စွမ်းနှင့် ရှင်းလင်းသော ရည်မှန်းချက်။',
+        questions: [
+          'မိမိ၏ CV/Resume သည် အမှားကင်းပြီး လုပ်ခဲ့ဖူးသော တာဝန်များအပြင် ရရှိခဲ့သည့် ရလဒ်/အောင်မြင်မှုများကိုပါ ထင်ရှားစွာ ဖော်ပြထားသည်။',
+          'အင်တာဗျူးတွင် အတွေ့အကြုံအခြေပြု မေးခွန်းများ ("...ကြုံခဲ့ဖူးသည့် အဖြစ်အပျက်ကို ပြောပြပါ") ကို စနစ်တကျ ဖြေဆိုနိုင်သည်။',
+          'နောက်လာမည့် ၁ နှစ်မှ ၂ နှစ်အတွင်း မိမိတက်လှမ်းလိုသော ရာထူးနှင့် ထပ်မံလေ့လာရမည့် စွမ်းရည်များကို ရှင်းလင်းစွာ သိရှိထားသည်။'
+        ],
+        strengthPitch: 'မိမိ၏ ၁-၂ နှစ် ရည်မှန်းချက်နှင့် ကုမ္ပဏီတွင် မည်သို့အကျိုးပြုလိုကြောင်း တိကျစွာပြောပြခြင်းဖြင့် ရင့်ကျက်မှုကို ပြသပါ။',
+        growthAdvice: 'CV ရှိ အချက်တိုင်းကို "ဘာလုပ်ခဲ့သလဲ + ဘယ်လိုရလဒ်ရခဲ့သလဲ" ဟု ပြင်ဆင်ရေးသားပြီး အင်တာဗျူးမေးခွန်း ၅ ခုကို ကြိုတင်လေ့ကျင့်ပါ။',
+        suggestions: [
+          'သင့် CV တွင် လုပ်ဆောင်ခဲ့သည့် တာဝန်များသာမက ရရှိခဲ့သော ရလဒ်များ (ကိန်းဂဏန်း သို့မဟုတ် တိုးတက်မှု) ပါဝင်အောင် ပြန်လည်မွမ်းမံပါ။',
+          'ယနေ့ပြပွဲတွင် တွေ့ဆုံခဲ့သော HR နှင့် ဌာနတာဝန်ခံများထံ ၂၄ နာရီအတွင်း ကျေးဇူးတင်ကြောင်းနှင့် စိတ်ဝင်စားကြောင်း Follow-up အီးမေးလ်တစ်စောင် ပေးပို့ပါ။'
+        ]
+      }
+    ];
+
+    const DEPARTMENTS = [
+      {
+        id: 'sales_agency',
+        nameMm: 'အရောင်းနှင့် အေးဂျင့်ဌာန',
+        nameEn: 'Sales, Branch Sales & Agency',
+        icon: 'handshake',
+        weights: { cust: 0.30, comm: 0.30, career: 0.15, team: 0.15, prob: 0.05, digital: 0.05 },
+        keySkills: ['ဖောက်သည်ဗဟိုပြုမှု', 'ဆက်သွယ်ပြောဆိုမှု'],
+        reasonMm: 'ဖောက်သည်များနှင့် ယုံကြည်မှုတည်ဆောက်နိုင်စွမ်း၊ ဆက်သွယ်ပြောဆိုမှုကောင်းမွန်ခြင်းနှင့် စီးပွားရေးအမြင်ရှိခြင်းတို့ကြောင့် အရောင်းနှင့် ဈေးကွက်ချဲ့ထွင်ရေးကဏ္ဍတွင် အထူးအောင်မြင်နိုင်ပါသည်။'
+      },
+      {
+        id: 'underwriting',
+        nameMm: 'လုပ်ငန်းသစ်နှင့် အာမခံစိစစ်ရေးဌာန',
+        nameEn: 'New Business & Underwriting',
+        icon: 'shield-check',
+        weights: { prob: 0.35, digital: 0.25, cust: 0.15, comm: 0.10, team: 0.10, career: 0.05 },
+        keySkills: ['ပြဿနာဖြေရှင်းမှု', 'ဒစ်ဂျစ်တယ်ကျွမ်းကျင်မှု'],
+        reasonMm: 'အန္တရာယ်နှင့် အချက်အလက်များကို စနစ်တကျ ခွဲခြမ်းစိတ်ဖြာနိုင်စွမ်း၊ တိကျသေချာမှုတို့ကြောင့် အာမခံစိစစ်ရေးနှင့် ပေါ်လစီစီမံခန့်ခွဲမှုအတွက် အထူးသင့်တော်ပါသည်။'
+      },
+      {
+        id: 'claims',
+        nameMm: 'အာမခံလျော်ကြေးဌာန',
+        nameEn: 'Claims Department',
+        icon: 'heart-handshake',
+        weights: { cust: 0.30, prob: 0.25, team: 0.20, comm: 0.15, digital: 0.05, career: 0.05 },
+        keySkills: ['ဖောက်သည်ဗဟိုပြုမှု', 'ပြဿနာဖြေရှင်းမှု'],
+        reasonMm: 'ဖောက်သည်အပေါ် စာနာနားလည်မှု၊ ဖိအားအောက်တွင် စိတ်တည်ငြိမ်စွာ တာဝန်ယူဖြေရှင်းနိုင်စွမ်းတို့ကြောင့် လျော်ကြေးဝန်ဆောင်မှုကဏ္ဍနှင့် အကိုက်ညီဆုံးဖြစ်ပါသည်။'
+      },
+      {
+        id: 'marketing',
+        nameMm: 'ဈေးကွက်မြှင့်တင်ရေးဌာန',
+        nameEn: 'Marketing Department',
+        icon: 'megaphone',
+        weights: { comm: 0.30, cust: 0.25, digital: 0.20, prob: 0.10, career: 0.10, team: 0.05 },
+        keySkills: ['ဆက်သွယ်ပြောဆိုမှု', 'ဒစ်ဂျစ်တယ်ကျွမ်းကျင်မှု'],
+        reasonMm: 'ဖောက်သည်လိုအပ်ချက်ကို နားလည်ခြင်း၊ ရှင်းလင်းစွာတင်ပြနိုင်မှုနှင့် ဒစ်ဂျစ်တယ်ကျွမ်းကျင်မှုတို့ ပေါင်းစပ်ထားသောကြောင့် ဈေးကွက်မြှင့်တင်ရေးအတွက် သင့်တော်ပါသည်။'
+      },
+      {
+        id: 'tech_is',
+        nameMm: 'နည်းပညာနှင့် သတင်းအချက်အလက်စနစ်ဌာန',
+        nameEn: 'Technology & Information System (IT/IS)',
+        icon: 'cpu',
+        weights: { digital: 0.45, prob: 0.35, team: 0.08, comm: 0.05, career: 0.04, cust: 0.03 },
+        keySkills: ['ဒစ်ဂျစ်တယ်ကျွမ်းကျင်မှု', 'ပြဿနာဖြေရှင်းမှု'],
+        reasonMm: 'နည်းပညာအသစ်များကို အမြန်လေ့လာနိုင်စွမ်းနှင့် စနစ်တကျ တွေးခေါ်ဖြေရှင်းနိုင်စွမ်းမြင့်မားသောကြောင့် နည်းပညာနှင့် ဒေတာစနစ်ပိုင်းတွင် အားသာနိုင်ပါသည်။'
+      },
+      {
+        id: 'hr_hrd',
+        nameMm: 'လူ့စွမ်းအားအရင်းအမြစ်နှင့် ဖွံ့ဖြိုးရေးဌာန',
+        nameEn: 'HR & HRD Department',
+        icon: 'users',
+        weights: { team: 0.30, comm: 0.25, career: 0.20, prob: 0.10, cust: 0.10, digital: 0.05 },
+        keySkills: ['ပူးပေါင်းဆောင်ရွက်မှု', 'ဆက်သွယ်ပြောဆိုမှု'],
+        reasonMm: 'အဖွဲ့အစည်းပူးပေါင်းဆောင်ရွက်မှု၊ စိတ်ခံစားမှုနားလည်နိုင်စွမ်း (EQ) နှင့် လူမှုဆက်ဆံရေးကောင်းမွန်မှုတို့ကြောင့် ဝန်ထမ်းရေးရာနှင့် သင်တန်းဖွံ့ဖြိုးရေးအတွက် သင့်တော်ပါသည်။'
+      },
+      {
+        id: 'finance',
+        nameMm: 'ဘဏ္ဍာရေးနှင့် စာရင်းကိုင်ဌာန',
+        nameEn: 'Finance & Accounts Department',
+        icon: 'calculator',
+        weights: { prob: 0.30, digital: 0.30, career: 0.15, team: 0.15, comm: 0.05, cust: 0.05 },
+        keySkills: ['ပြဿနာဖြေရှင်းမှု', 'ဒစ်ဂျစ်တယ်ကျွမ်းကျင်မှု'],
+        reasonMm: 'တိကျသေချာမှု၊ ကိန်းဂဏန်းအချက်အလက်နှင့် Excel/Digital tools များကို စနစ်တကျ ကိုင်တွယ်နိုင်စွမ်းတို့ကြောင့် ဘဏ္ဍာရေးနှင့် စာရင်းကိုင်ပိုင်းနှင့် ကိုက်ညီပါသည်။'
+      },
+      {
+        id: 'admin',
+        nameMm: 'အုပ်ချုပ်ရေးဌာန',
+        nameEn: 'Administration Department',
+        icon: 'clipboard-list',
+        weights: { team: 0.25, cust: 0.20, digital: 0.20, comm: 0.15, prob: 0.10, career: 0.10 },
+        keySkills: ['ပူးပေါင်းဆောင်ရွက်မှု', 'ဖောက်သည်ဗဟိုပြုမှု'],
+        reasonMm: 'ဌာနအချင်းချင်း ချိတ်ဆက်ညှိနှိုင်းနိုင်မှု၊ အလုပ်တာဝန်များကို စနစ်တကျ စီမံခန့်ခွဲနိုင်စွမ်းတို့ကြောင့် အုပ်ချုပ်ရေးနှင့် ရုံးလုပ်ငန်းပံ့ပိုးမှုအတွက် သင့်တော်ပါသည်။'
+      },
+      {
+        id: 'legal_audit',
+        nameMm: 'ဥပဒေ၊ လိုက်နာမှုနှင့် အတွင်းစာရင်းစစ်ဌာန',
+        nameEn: 'Legal, Compliance & Internal Audit',
+        icon: 'scale',
+        weights: { prob: 0.35, comm: 0.20, career: 0.20, digital: 0.15, team: 0.05, cust: 0.05 },
+        keySkills: ['ပြဿနာဖြေရှင်းမှု', 'အင်တာဗျူးအဆင်သင့်ဖြစ်မှု'],
+        reasonMm: 'အချက်အလက်အခြေပြု စစ်ဆေးဆန်းစစ်နိုင်စွမ်း၊ စည်းမျဉ်းစည်းကမ်းလိုက်နာမှုနှင့် ရှင်းလင်းတိကျစွာ အစီရင်ခံတင်ပြနိုင်မှုတို့ကြောင့် ဤဌာနနှင့် ကိုက်ညီပါသည်။'
+      }
+    ];
+
+    // ==================== STATE ====================
+    let state = {
+      view: 'landing',
+      candidateName: '',
+      candidateEmail: '',
+      careerStage: 'early',
+      currentStep: 0,
+      answers: {},
+      completedActions: {},
+      autoEmailSentForSession: false,
+      savedToSheetForSession: false
+    };
+
+    let radarChartInstance = null;
+    let barChartInstance = null;
+    let toastTimer = null;
+
+    // ==================== STORAGE ====================
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {}
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const parsed = JSON.parse(raw);
+        if (parsed && typeof parsed === 'object') {
+          state = { ...state, ...parsed };
+        }
+      } catch (e) {}
+    }
+
+    function getWebhookUrl() {
+      try {
+        const saved = localStorage.getItem(WEBHOOK_STORAGE_KEY);
+        if (saved && saved.trim()) return saved.trim();
+      } catch (e) {}
+      if (DEFAULT_WEBHOOK_URL && DEFAULT_WEBHOOK_URL !== 'YOUR_WEB_APP_URL_HERE') {
+        return DEFAULT_WEBHOOK_URL;
+      }
+      return '';
+    }
+
+    function setWebhookUrl(url) {
+      try {
+        if (url && url.trim()) localStorage.setItem(WEBHOOK_STORAGE_KEY, url.trim());
+        else localStorage.removeItem(WEBHOOK_STORAGE_KEY);
+      } catch (e) {}
+    }
+
+    // ==================== UI HELPERS ====================
+    function showToast(message, iconName = 'info') {
+      const toast = document.getElementById('toast');
+      const msgEl = document.getElementById('toastMessage');
+      const iconEl = document.getElementById('toastIcon');
+      msgEl.textContent = message;
+      iconEl.setAttribute('data-lucide', iconName);
+      toast.classList.remove('hidden');
+      if (window.lucide) lucide.createIcons();
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 3600);
+    }
+
+    function setView(viewName) {
+      state.view = viewName;
+      document.getElementById('viewLanding').classList.toggle('hidden', viewName !== 'landing');
+      document.getElementById('viewAssessment').classList.toggle('hidden', viewName !== 'assessment');
+      document.getElementById('viewReport').classList.toggle('hidden', viewName !== 'report');
+
+      document.getElementById('navResetBtn').classList.toggle('hidden', viewName === 'landing');
+      document.getElementById('navSampleBtn').classList.toggle('hidden', viewName === 'report');
+
+      saveState();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (window.lucide) lucide.createIcons();
+    }
+
+    // ==================== LANDING ====================
+    function renderLanding() {
+      document.getElementById('candidateName').value = state.candidateName || '';
+      document.getElementById('candidateEmail').value = state.candidateEmail || '';
+      document.getElementById('careerStage').value = state.careerStage || 'early';
+
+      const dimGrid = document.getElementById('landingDimensionsGrid');
+      dimGrid.innerHTML = DIMENSIONS.map(d => `
+        <div class="bg-white rounded-xl border border-slate-200 p-3.5 flex items-start gap-2.5">
+          <div class="w-8 h-8 rounded-lg bg-brand-50 text-brand-800 flex items-center justify-center shrink-0 mt-0.5">
+            <i data-lucide="${d.icon}" class="w-4 h-4"></i>
+          </div>
+          <div>
+            <div class="text-xs font-bold text-slate-800">${d.short}</div>
+            <div class="text-[11px] text-slate-500 mt-0.5 leading-relaxed">${d.desc}</div>
+          </div>
+        </div>
+      `).join('');
+
+      if (window.lucide) lucide.createIcons();
+    }
+
+    // ==================== ASSESSMENT ====================
+    function getAnsweredCount() {
+      let count = 0;
+      DIMENSIONS.forEach(d => {
+        d.questions.forEach((_, idx) => {
+          if (state.answers[`${d.id}_${idx}`]) count++;
+        });
+      });
+      return count;
+    }
+
+    function renderAssessmentStep() {
+      const dim = DIMENSIONS[state.currentStep];
+      const totalQuestions = DIMENSIONS.length * 3;
+      const answeredCount = getAnsweredCount();
+      const pct = Math.round((answeredCount / totalQuestions) * 100);
+
+      document.getElementById('stepCounterBadge').textContent = `အပိုင်း ${state.currentStep + 1} / ${DIMENSIONS.length}`;
+      document.getElementById('currentDimTitle').textContent = dim.name;
+      document.getElementById('progressPercentText').textContent = `${pct}%`;
+      document.getElementById('progressBarFill').style.width = `${pct}%`;
+
+      const stepDots = document.getElementById('stepDots');
+      stepDots.innerHTML = DIMENSIONS.map((d, idx) => {
+        const allDone = d.questions.every((_, qIdx) => Boolean(state.answers[`${d.id}_${qIdx}`]));
+        const isCurrent = idx === state.currentStep;
+        let cls = 'bg-slate-200';
+        if (isCurrent) cls = 'bg-brand-600 ring-2 ring-brand-600/25';
+        else if (allDone) cls = 'bg-emerald-500';
+        return `
+          <button
+            type="button"
+            data-step-idx="${idx}"
+            title="${d.short}"
+            class="step-dot h-2 flex-1 rounded-full transition-all ${cls}"
+            aria-label="${d.short}"
+          ></button>
+        `;
+      }).join('');
+
+      stepDots.querySelectorAll('.step-dot').forEach(dot => {
+        dot.addEventListener('click', () => {
+          state.currentStep = Number(dot.dataset.stepIdx);
+          saveState();
+          renderAssessmentStep();
+        });
+      });
+
+      const container = document.getElementById('questionsContainer');
+      container.innerHTML = dim.questions.map((qText, qIdx) => {
+        const qKey = `${dim.id}_${qIdx}`;
+        const currentVal = state.answers[qKey] || 0;
+        const globalNum = state.currentStep * 3 + qIdx + 1;
+
+        return `
+          <div class="bg-white rounded-2xl border ${currentVal ? 'border-emerald-200' : 'border-slate-200'} p-5 shadow-sm transition-colors">
+            <div class="flex items-start gap-3">
+              <span class="w-7 h-7 rounded-lg ${currentVal ? 'bg-emerald-100 text-emerald-800' : 'bg-slate-100 text-slate-600'} text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">
+                ${globalNum}
+              </span>
+              <p class="text-sm sm:text-base font-medium text-slate-900 leading-relaxed">${qText}</p>
+            </div>
+
+            <div class="mt-4 grid grid-cols-5 gap-2 sm:gap-3">
+              ${[1, 2, 3, 4, 5].map(val => {
+                const active = currentVal === val;
+                return `
+                  <button
+                    type="button"
+                    data-qkey="${qKey}"
+                    data-val="${val}"
+                    class="rating-btn flex flex-col items-center justify-center py-2.5 px-1 rounded-xl border-2 text-center focus:outline-none ${
+                      active
+                        ? 'border-brand-600 bg-brand-900 text-white shadow-sm'
+                        : 'border-slate-200 bg-slate-50/60 hover:border-brand-600/50 hover:bg-brand-50/50 text-slate-700'
+                    }"
+                  >
+                    <span class="text-base font-bold leading-none">${val}</span>
+                    <span class="mt-1.5 text-[10px] font-medium leading-tight hidden sm:block ${active ? 'text-blue-100' : 'text-slate-500'}">
+                      ${RATING_LABELS[val]}
+                    </span>
+                  </button>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      container.querySelectorAll('.rating-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.answers[btn.dataset.qkey] = Number(btn.dataset.val);
+          saveState();
+          renderAssessmentStep();
+        });
+      });
+
+      const isLast = state.currentStep === DIMENSIONS.length - 1;
+      document.getElementById('nextStepLabel').textContent = isLast ? 'ရလဒ်အစီရင်ခံစာ ထုတ်ယူမည်' : 'နောက်အပိုင်းသို့';
+      if (window.lucide) lucide.createIcons();
+    }
+
+    // ==================== SCORING & DEPARTMENT RECOMMENDATION ENGINE ====================
+    function computeReportData() {
+      const scoreMap = {};
+      const dimResults = DIMENSIONS.map(d => {
+        const vals = d.questions.map((_, idx) => Number(state.answers[`${d.id}_${idx}`] || 3));
+        const rawSum = vals.reduce((a, b) => a + b, 0);
+        const score = Math.round((rawSum / 15) * 100);
+        scoreMap[d.id] = score;
+        return { ...d, score };
+      });
+
+      const overallScore = Math.round(
+        dimResults.reduce((acc, r) => acc + r.score, 0) / dimResults.length
+      );
+
+      const sortedDesc = [...dimResults].sort((a, b) => b.score - a.score);
+      const sortedAsc = [...dimResults].sort((a, b) => a.score - b.score);
+
+      const topStrengths = sortedDesc.slice(0, 2);
+      const topGrowth = sortedAsc.slice(0, 2);
+
+      const rankedDepts = DEPARTMENTS.map(dept => {
+        let weightedScore = 0;
+        Object.keys(dept.weights).forEach(dimId => {
+          weightedScore += (scoreMap[dimId] || 60) * dept.weights[dimId];
+        });
+        const topWeightDim = Object.entries(dept.weights).sort((a, b) => b[1] - a[1])[0][0];
+        const strengthBonus = topStrengths[0].id === topWeightDim ? 4 : (topStrengths[1].id === topWeightDim ? 2 : 0);
+        const matchPct = Math.min(99, Math.round(weightedScore + strengthBonus));
+        return { ...dept, matchPct };
+      }).sort((a, b) => b.matchPct - a.matchPct);
+
+      const topDepartments = rankedDepts.slice(0, 3);
+
+      let tier = 'အခြေခံတည်ဆောက်ဆဲ (Foundation Builder)';
+      let summary = '';
+      if (overallScore >= 85) {
+        tier = 'အလုပ်အတွက် အထူးအဆင်သင့်ဖြစ်သူ (Job-Ready Leader)';
+        summary = `သင်သည် လုပ်ငန်းခွင်စွမ်းရည်များ ပြည့်စုံကောင်းမွန်ပြီး အထူးသဖြင့် ${topDepartments[0].nameMm} (${topDepartments[0].nameEn}) ကဲ့သို့သော ဌာနများတွင် ချက်ချင်းလက်တွေ့ အကျိုးပြုနိုင်မည့် အလားအလာရှိပါသည်။`;
+      } else if (overallScore >= 70) {
+        tier = 'အလားအလာကောင်းသူ (Strong Contender)';
+        summary = `သင်သည် ${topStrengths[0].short} နှင့် ${topStrengths[1].short} ပိုင်းတွင် အားသာပြီး ${topDepartments[0].nameMm} နှင့် ${topDepartments[1].nameMm} တို့အတွက် အထူးသင့်တော်ပါသည်။ ${topGrowth[0].short} ကို အနည်းငယ် ထပ်မံမြှင့်တင်ပါက ပိုမိုထင်ပေါ်လာပါမည်။`;
+      } else if (overallScore >= 55) {
+        tier = 'တိုးတက်မှုအလားအလာရှိသူ (Rising Talent)';
+        summary = `သင့်တွင် ${topStrengths[0].short} အားသာချက်ရှိပြီး ${topDepartments[0].nameMm} တွင် စတင်လေ့လာလုပ်ကိုင်ရန် သင့်တော်ပါသည်။ အောက်ပါ အကြံပြုချက် (၅) ချက်ကို လက်တွေ့လုပ်ဆောင်ခြင်းဖြင့် အင်တာဗျူးအဆင်သင့်ဖြစ်မှုကို အမြန်မြှင့်တင်နိုင်ပါမည်။`;
+      } else {
+        tier = 'အခြေခံတည်ဆောက်ဆဲ (Foundation Builder)';
+        summary = `သင်သည် အသက်မွေးဝမ်းကျောင်းလမ်းကြောင်း စတင်တည်ဆောက်ရန် ကောင်းမွန်သော အဆင့်တွင်ရှိနေပါသည်။ ${topGrowth[0].short} နှင့် ${topGrowth[1].short} အတွက် အောက်ပါ အကြံပြုချက် (၅) ချက်ကို စတင်လေ့ကျင့်ပါ။`;
+      }
+
+      const topIds = new Set(topStrengths.map(s => s.id));
+      let archetype = 'ဘက်စုံမျှတသူ (Balanced All-Rounder)';
+      if (topIds.has('prob') && topIds.has('digital')) archetype = 'ဒေတာနှင့် ပြဿနာဖြေရှင်းသူ (Analytical Digital Builder)';
+      else if (topIds.has('comm') && topIds.has('cust')) archetype = 'ဖောက်သည်ဗဟိုပြု ဆက်သွယ်ရေးကျွမ်းကျင်သူ (Client-First Communicator)';
+      else if (topIds.has('team') && topIds.has('comm')) archetype = 'အဖွဲ့အစည်းချိတ်ဆက်ဦးဆောင်သူ (Collaborative Catalyst)';
+      else if (topIds.has('prob') && topIds.has('cust')) archetype = 'အဖြေရှာ ဝန်ဆောင်မှုအကြံပေး (Solution-Driven Advisor)';
+      else if (topIds.has('career') && topIds.has('comm')) archetype = 'အင်တာဗျူးအဆင်သင့် ဗျူဟာရှင် (Interview-Ready Strategist)';
+      else if (topIds.has('team') && topIds.has('cust')) archetype = 'ဝန်ဆောင်မှုနှင့် လူမှုဆက်ဆံရေး ချန်ပီယံ (Service & People Champion)';
+      else if (topIds.has('prob') && topIds.has('team')) archetype = 'စနစ်တကျ ပူးပေါင်းဖြေရှင်းသူ (Structured Team Solver)';
+
+      const suggestions = [
+        {
+          id: `sug_1_${topGrowth[0].id}`,
+          dimName: topGrowth[0].short,
+          priority: 'အရေးကြီးဆုံး',
+          text: topGrowth[0].suggestions[0]
+        },
+        {
+          id: `sug_2_${topGrowth[0].id}`,
+          dimName: topGrowth[0].short,
+          priority: 'ဦးစားပေး',
+          text: topGrowth[0].suggestions[1]
+        },
+        {
+          id: `sug_3_${topGrowth[1].id}`,
+          dimName: topGrowth[1].short,
+          priority: 'ဦးစားပေး',
+          text: topGrowth[1].suggestions[0]
+        },
+        {
+          id: `sug_4_${topGrowth[1].id}`,
+          dimName: topGrowth[1].short,
+          priority: 'တိုးတက်ရန်',
+          text: topGrowth[1].suggestions[1]
+        },
+        {
+          id: `sug_5_${topDepartments[0].id}`,
+          dimName: topDepartments[0].nameMm,
+          priority: 'ယနေ့ပြပွဲအတွက်',
+          text: `သင့်ရလဒ်နှင့် အကိုက်ညီဆုံးဖြစ်သော "${topDepartments[0].nameMm} (${topDepartments[0].nameEn})" ဌာန၏ လစ်လပ်ရာထူးများကို FNI General Booth တွင် ဦးစားပေးမေးမြန်းပြီး သင့် ${topStrengths[0].short} အားသာချက်ကို မိတ်ဆက်ပြောပြပါ။`
+        }
+      ];
+
+      return {
+        dimResults,
+        sortedDesc,
+        overallScore,
+        tier,
+        archetype,
+        summary,
+        topStrengths,
+        topGrowth,
+        topDepartments,
+        suggestions
+      };
+    }
+
+    // ==================== EMAIL COMPOSITION & AUTO-SEND ====================
+    function buildEmailPayload(data) {
+      const name = (state.candidateName || '').trim() || 'Candidate';
+      const subject = `FNI General Job Fair — ${name} ၏ ကိုယ်ရည်ကိုယ်သွေး ဆန်းစစ်မှုရလဒ်နှင့် ဌာနအကြံပြုချက်`;
+      const body = [
+        `မင်္ဂလာပါ ${name}၊`,
+        ``,
+        `FNI General အလုပ်အကိုင်ပြပွဲ (Job Fair) တွင် ကိုယ်ရည်ကိုယ်သွေး ဆန်းစစ်မှု ဖြေဆိုပေးသည့်အတွက် ကျေးဇူးတင်ပါသည်။ သင့်ရလဒ်အကျဉ်းချုပ်မှာ အောက်ပါအတိုင်းဖြစ်ပါသည် -`,
+        ``,
+        `■ စုစုပေါင်း အဆင်သင့်ဖြစ်မှု: ${data.overallScore}% (${data.tier})`,
+        `■ ကိုယ်ရည်ကိုယ်သွေး ပုံစံ: ${data.archetype}`,
+        ``,
+        `■ သင့်နှင့် အကိုက်ညီဆုံး ဌာန (၃) ခု (Recommended Departments):`,
+        ...data.topDepartments.map((d, i) => `  ${i + 1}. ${d.nameMm} (${d.nameEn}) — ကိုက်ညီမှု ${d.matchPct}%`),
+        ``,
+        `■ စွမ်းရည် (၆) ရပ် ရမှတ်များ:`,
+        ...data.sortedDesc.map(r => `  - ${r.short}: ${r.score}%`),
+        ``,
+        `■ သင့်အတွက် အကြံပြုချက် (၅) ချက်:`,
+        ...data.suggestions.map((s, i) => `  ${i + 1}. [${s.dimName}] ${s.text}`),
+        ``,
+        `FNI General HR Development & Talent Acquisition`
+      ].join('\n');
+
+      return { subject, body };
+    }
+
+    function openGmailCompose() {
+      const email = (state.candidateEmail || '').trim();
+      if (!email) {
+        showToast('Gmail လိပ်စာ မဖြည့်ရသေးပါ။', 'alert-circle');
+        return;
+      }
+      const webhookUrl = getWebhookUrl();
+      if (!webhookUrl) {
+        document.getElementById('webhookUrlInput').value = '';
+        document.getElementById('hrSetupModal').classList.remove('hidden');
+        if (window.lucide) lucide.createIcons();
+        showToast('Google Apps Script Web App URL ကို ထည့်သွင်းပေးပါ။', 'settings');
+        return;
+      }
+      const data = computeReportData();
+      state.autoEmailSentForSession = false;
+      tryAutoSendWebhook(data, true);
+    }
+
+    async function tryAutoSendWebhook(data, manualTrigger = false) {
+      const webhookUrl = getWebhookUrl();
+      const email = (state.candidateEmail || '').trim();
+      const badge = document.getElementById('emailDeliveryBadge');
+      const sendBtn = document.getElementById('sendGmailBtn');
+      if (!webhookUrl || !email) return;
+      if (!manualTrigger && state.autoEmailSentForSession) return;
+
+      badge.textContent = 'Gmail သို့ တိုက်ရိုက်ပေးပို့နေပါသည်...';
+      badge.className = 'px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-blue-100 text-blue-800';
+      badge.classList.remove('hidden');
+      if (sendBtn) {
+        sendBtn.disabled = true;
+        sendBtn.classList.add('opacity-70', 'cursor-not-allowed');
+      }
+
+      const { subject, body } = buildEmailPayload(data);
+      const scoresObj = {};
+      data.dimResults.forEach(d => { scoresObj[d.id] = d.score; });
+      const shouldSaveToSheet = !state.savedToSheetForSession;
+
+      try {
+        await fetch(webhookUrl, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify({
+            name: state.candidateName,
+            email,
+            careerStage: STAGE_LABELS[state.careerStage] || state.careerStage,
+            subject,
+            body,
+            overallScore: data.overallScore,
+            tier: data.tier,
+            archetype: data.archetype,
+            topDepartments: data.topDepartments.map(d => `${d.nameEn} (${d.matchPct}%)`),
+            scores: scoresObj,
+            saveToSheet: shouldSaveToSheet
+          })
+        });
+        state.autoEmailSentForSession = true;
+        state.savedToSheetForSession = true;
+        saveState();
+        badge.textContent = 'Gmail သို့ တိုက်ရိုက်ပေးပို့ပြီးပါပြီ';
+        badge.className = 'px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800';
+        showToast(`${email} သို့ ရလဒ်အပြည့်အစုံကို တိုက်ရိုက်ပေးပို့ပြီးပါပြီ။`, 'mail-check');
+      } catch (err) {
+        badge.textContent = 'ပေးပို့မှု မအောင်မြင်ပါ — URL ကို ပြန်စစ်ပါ';
+        badge.className = 'px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-rose-100 text-rose-800';
+        showToast('ပေးပို့၍မရပါ။ Google Apps Script URL မှန်ကန်မှုကို ပြန်စစ်ပေးပါ။', 'alert-circle');
+      } finally {
+        if (sendBtn) {
+          sendBtn.disabled = false;
+          sendBtn.classList.remove('opacity-70', 'cursor-not-allowed');
+        }
+      }
+    }
+
+    // ==================== REPORT RENDERING ====================
+    function renderReport() {
+      const data = computeReportData();
+      const displayName = (state.candidateName || '').trim() || 'ဖြေဆိုသူ';
+      const displayEmail = (state.candidateEmail || '').trim() || 'မဖြည့်သွင်းရသေးပါ';
+      const todayStr = new Date().toLocaleDateString('en-GB', { year: 'numeric', month: 'short', day: 'numeric' });
+
+      document.getElementById('reportEmailDisplay').textContent = displayEmail;
+      document.getElementById('reportStageBadge').textContent = STAGE_LABELS[state.careerStage] || STAGE_LABELS.early;
+      document.getElementById('reportDateText').textContent = todayStr;
+      document.getElementById('reportCandidateTitle').textContent = `${displayName} ၏ ဆန်းစစ်မှုရလဒ် အစီရင်ခံစာ`;
+      document.getElementById('reportArchetypeBadge').textContent = data.archetype;
+      document.getElementById('reportExecutiveSummary').textContent = data.summary;
+      document.getElementById('reportOverallScore').textContent = data.overallScore;
+      document.getElementById('reportTierBadge').textContent = data.tier;
+
+      document.getElementById('recommendedDeptsGrid').innerHTML = data.topDepartments.map((dept, idx) => {
+        const isTop = idx === 0;
+        return `
+          <div class="rounded-2xl border-2 ${isTop ? 'border-brand-600 bg-brand-50/40' : 'border-slate-200 bg-slate-50/50'} p-4 flex flex-col justify-between gap-3">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold ${isTop ? 'bg-brand-900 text-white' : 'bg-slate-200 text-slate-700'}">
+                  ${isTop ? 'အကိုက်ညီဆုံး #1' : `သင့်တော်မှု #${idx + 1}`}
+                </span>
+                <span class="text-sm font-bold ${isTop ? 'text-brand-700' : 'text-emerald-700'}">${dept.matchPct}% ကိုက်ညီ</span>
+              </div>
+              <div class="flex items-start gap-2.5">
+                <div class="w-9 h-9 rounded-xl ${isTop ? 'bg-brand-900 text-white' : 'bg-white border border-slate-200 text-brand-800'} flex items-center justify-center shrink-0">
+                  <i data-lucide="${dept.icon}" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <div class="text-sm font-bold text-slate-900 leading-snug">${dept.nameMm}</div>
+                  <div class="text-[11px] font-semibold text-slate-500">${dept.nameEn}</div>
+                </div>
+              </div>
+              <div class="mt-3 w-full h-1.5 bg-slate-200 rounded-full overflow-hidden">
+                <div class="h-full ${isTop ? 'bg-brand-600' : 'bg-emerald-500'} rounded-full" style="width: ${dept.matchPct}%"></div>
+              </div>
+              <p class="mt-3 text-xs text-slate-700 leading-relaxed">${dept.reasonMm}</p>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              ${dept.keySkills.map(sk => `<span class="px-2 py-0.5 rounded-md bg-white border border-slate-200 text-[10px] font-semibold text-slate-600">${sk}</span>`).join('')}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('strengthsList').innerHTML = data.topStrengths.map(s => `
+        <div class="rounded-xl bg-emerald-50/70 border border-emerald-200/70 p-4">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-sm font-bold text-slate-900">${s.short}</span>
+            <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-600 text-white">${s.score}%</span>
+          </div>
+          <p class="mt-2 text-xs text-slate-700 leading-relaxed">
+            <strong class="text-emerald-800">အင်တာဗျူးအကြံပြုချက် -</strong> ${s.strengthPitch}
+          </p>
+        </div>
+      `).join('');
+
+      document.getElementById('growthList').innerHTML = data.topGrowth.map(g => `
+        <div class="rounded-xl bg-amber-50/70 border border-amber-200/70 p-4">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-sm font-bold text-slate-900">${g.short}</span>
+            <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-600 text-white">${g.score}%</span>
+          </div>
+          <p class="mt-2 text-xs text-slate-700 leading-relaxed">
+            <strong class="text-amber-800">တိုးတက်စေရန် -</strong> ${g.growthAdvice}
+          </p>
+        </div>
+      `).join('');
+
+      renderSuggestions(data.suggestions);
+
+      document.getElementById('scorecardTableBody').innerHTML = data.sortedDesc.map(r => {
+        let statusHtml = '';
+        if (r.score >= 80) {
+          statusHtml = `<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800">အားသာချက် (Strong)</span>`;
+        } else if (r.score >= 65) {
+          statusHtml = `<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-100 text-blue-800">ကောင်းမွန် (Good)</span>`;
+        } else {
+          statusHtml = `<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-100 text-amber-800">တိုးတက်ရန်လို (Focus)</span>`;
+        }
+        return `
+          <tr>
+            <td class="py-3 pr-4 font-semibold text-slate-900">${r.name}</td>
+            <td class="py-3 px-3 text-center font-bold text-slate-900">${r.score}%</td>
+            <td class="py-3 px-3 text-center text-slate-500">${BENCHMARK_TARGET}%</td>
+            <td class="py-3 pl-3">${statusHtml}</td>
+          </tr>
+        `;
+      }).join('');
+
+      renderCharts(data);
+      tryAutoSendWebhook(data);
+
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function renderSuggestions(suggestions) {
+      const container = document.getElementById('suggestionsContainer');
+      const completedCount = suggestions.filter(s => Boolean(state.completedActions[s.id])).length;
+      document.getElementById('actionCompletedCount').textContent = completedCount;
+      document.getElementById('actionTotalCount').textContent = suggestions.length;
+
+      container.innerHTML = suggestions.map((item, idx) => {
+        const checked = Boolean(state.completedActions[item.id]);
+        return `
+          <label class="flex items-start gap-3 p-4 rounded-xl border ${
+            checked ? 'border-emerald-200 bg-emerald-50/50' : 'border-slate-200 bg-slate-50/50 hover:bg-slate-50'
+          } cursor-pointer transition-colors">
+            <input
+              type="checkbox"
+              data-action-id="${item.id}"
+              ${checked ? 'checked' : ''}
+              class="action-checkbox mt-1 w-4 h-4 rounded border-slate-300 text-brand-900 focus:ring-brand-600 cursor-pointer shrink-0"
+            />
+            <div class="flex-1 min-w-0">
+              <div class="flex flex-wrap items-center gap-2 mb-1">
+                <span class="w-5 h-5 rounded-full bg-brand-900 text-white text-[11px] font-bold inline-flex items-center justify-center">${idx + 1}</span>
+                <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-brand-50 text-brand-800">${item.dimName}</span>
+                <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold ${
+                  item.priority === 'အရေးကြီးဆုံး' ? 'bg-amber-100 text-amber-800' : 'bg-slate-200/70 text-slate-700'
+                }">${item.priority}</span>
+              </div>
+              <p class="text-xs sm:text-sm ${checked ? 'line-through text-slate-400' : 'text-slate-800'} leading-relaxed">
+                ${item.text}
+              </p>
+            </div>
+          </label>
+        `;
+      }).join('');
+
+      container.querySelectorAll('.action-checkbox').forEach(cb => {
+        cb.addEventListener('change', () => {
+          const id = cb.dataset.actionId;
+          if (cb.checked) state.completedActions[id] = true;
+          else delete state.completedActions[id];
+          saveState();
+          renderSuggestions(suggestions);
+        });
+      });
+    }
+
+    function renderCharts(data) {
+      if (radarChartInstance) {
+        radarChartInstance.destroy();
+        radarChartInstance = null;
+      }
+      if (barChartInstance) {
+        barChartInstance.destroy();
+        barChartInstance = null;
+      }
+      if (typeof Chart === 'undefined') return;
+
+      const radarCtx = document.getElementById('radarChart').getContext('2d');
+      radarChartInstance = new Chart(radarCtx, {
+        type: 'radar',
+        data: {
+          labels: data.dimResults.map(d => d.short),
+          datasets: [
+            {
+              label: 'သင့်ရမှတ်',
+              data: data.dimResults.map(d => d.score),
+              backgroundColor: 'rgba(37, 99, 235, 0.22)',
+              borderColor: '#1E4780',
+              borderWidth: 2.5,
+              pointBackgroundColor: '#1E4780',
+              pointBorderColor: '#ffffff',
+              pointRadius: 4
+            },
+            {
+              label: 'စံနှုန်း (၇၅%)',
+              data: data.dimResults.map(() => BENCHMARK_TARGET),
+              backgroundColor: 'rgba(217, 119, 6, 0.08)',
+              borderColor: '#D97706',
+              borderWidth: 2,
+              borderDash: [5, 5],
+              pointBackgroundColor: '#D97706',
+              pointRadius: 3
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            r: {
+              min: 0,
+              max: 100,
+              ticks: { stepSize: 20, backdropColor: 'transparent', font: { size: 10 } },
+              pointLabels: { font: { size: 11, weight: '600' }, color: '#334155' },
+              grid: { color: '#E2E8F0' },
+              angleLines: { color: '#E2E8F0' }
+            }
+          },
+          plugins: {
+            legend: { position: 'bottom', labels: { boxWidth: 12, padding: 14, font: { size: 11, weight: '600' } } }
+          }
+        }
+      });
+
+      const barCtx = document.getElementById('barChart').getContext('2d');
+      barChartInstance = new Chart(barCtx, {
+        type: 'bar',
+        data: {
+          labels: data.sortedDesc.map(d => d.short),
+          datasets: [{
+            label: 'ရမှတ် (%)',
+            data: data.sortedDesc.map(d => d.score),
+            backgroundColor: data.sortedDesc.map(d =>
+              d.score >= 80 ? '#059669' : d.score >= 60 ? '#2563EB' : '#D97706'
+            ),
+            borderRadius: 6,
+            barThickness: 22
+          }]
+        },
+        options: {
+          indexAxis: 'y',
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            x: { min: 0, max: 100, grid: { color: '#F1F5F9' }, ticks: { callback: v => `${v}%`, font: { size: 11 } } },
+            y: { grid: { display: false }, ticks: { font: { size: 11, weight: '600' }, color: '#1E293B' } }
+          },
+          plugins: {
+            legend: { display: false },
+            tooltip: { callbacks: { label: ctx => `သင့်ရမှတ်: ${ctx.parsed.x}%` } }
+          }
+        }
+      });
+    }
+
+    // ==================== ACTIONS ====================
+    function loadSampleReport() {
+      state.candidateName = 'အောင်ကျော်မိုး';
+      state.candidateEmail = 'aungkyawmoe.sample@gmail.com';
+      state.careerStage = 'early';
+      state.answers = {
+        comm_0: 4, comm_1: 4, comm_2: 3,
+        prob_0: 5, prob_1: 5, prob_2: 4,
+        team_0: 4, team_1: 4, team_2: 4,
+        digital_0: 4, digital_1: 4, digital_2: 4,
+        cust_0: 4, cust_1: 3, cust_2: 3,
+        career_0: 3, career_1: 2, career_2: 3
+      };
+      state.completedActions = {};
+      state.autoEmailSentForSession = true;
+      state.savedToSheetForSession = true;
+      setView('report');
+      renderReport();
+      showToast('နမူနာရလဒ် အစီရင်ခံစာကို ပြသပေးထားပါသည်။', 'sparkles');
+    }
+
+    function copyText(text, successMsg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text)
+          .then(() => showToast(successMsg, 'check'))
+          .catch(() => fallbackCopy(text, successMsg));
+      } else {
+        fallbackCopy(text, successMsg);
+      }
+    }
+
+    function fallbackCopy(text, successMsg) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg, 'check');
+      } catch (e) {
+        showToast('ကူးယူ၍မရပါ။ PDF သိမ်းမည် ခလုတ်ကို အသုံးပြုပါ။', 'alert-circle');
+      }
+      document.body.removeChild(ta);
+    }
+
+    function copyReportSummary() {
+      const data = computeReportData();
+      const { body } = buildEmailPayload(data);
+      copyText(body, 'ရလဒ်အကျဉ်းချုပ်ကို ကူးယူပြီးပါပြီ။');
+    }
+
+    function performReset() {
+      state = {
+        view: 'landing',
+        candidateName: '',
+        candidateEmail: '',
+        careerStage: 'early',
+        currentStep: 0,
+        answers: {},
+        completedActions: {},
+        autoEmailSentForSession: false,
+        savedToSheetForSession: false
+      };
+      try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+      document.getElementById('confirmModal').classList.add('hidden');
+      document.getElementById('emailDeliveryBadge').classList.add('hidden');
+      renderLanding();
+      setView('landing');
+      showToast('အချက်အလက်များ ရှင်းလင်းပြီးပါပြီ။ အသစ်ပြန်လည်ဖြေဆိုနိုင်ပါသည်။', 'rotate-ccw');
+    }
+
+    // ==================== EVENT WIRING ====================
+    function bindEvents() {
+      document.getElementById('setupForm').addEventListener('submit', e => {
+        e.preventDefault();
+        const name = document.getElementById('candidateName').value.trim();
+        const email = document.getElementById('candidateEmail').value.trim();
+        if (!name) {
+          showToast('ကျေးဇူးပြု၍ သင့်အမည်ကို ဖြည့်သွင်းပါ။', 'alert-circle');
+          return;
+        }
+        if (!email || !email.includes('@') || !email.includes('.')) {
+          showToast('ကျေးဇူးပြု၍ မှန်ကန်သော Gmail လိပ်စာကို ဖြည့်သွင်းပါ။', 'alert-circle');
+          return;
+        }
+        state.candidateName = name;
+        state.candidateEmail = email;
+        state.careerStage = document.getElementById('careerStage').value;
+        state.currentStep = 0;
+        state.autoEmailSentForSession = false;
+        state.savedToSheetForSession = false;
+        setView('assessment');
+        renderAssessmentStep();
+      });
+
+      document.getElementById('landingSampleBtn').addEventListener('click', loadSampleReport);
+      document.getElementById('navSampleBtn').addEventListener('click', loadSampleReport);
+      document.getElementById('navHomeBtn').addEventListener('click', () => {
+        renderLanding();
+        setView('landing');
+      });
+
+      document.getElementById('navResetBtn').addEventListener('click', () => {
+        document.getElementById('confirmModal').classList.remove('hidden');
+      });
+      document.getElementById('retakeBtn').addEventListener('click', () => {
+        document.getElementById('confirmModal').classList.remove('hidden');
+      });
+      document.getElementById('modalCancelBtn').addEventListener('click', () => {
+        document.getElementById('confirmModal').classList.add('hidden');
+      });
+      document.getElementById('modalConfirmBtn').addEventListener('click', performReset);
+
+      document.getElementById('prevStepBtn').addEventListener('click', () => {
+        if (state.currentStep > 0) {
+          state.currentStep--;
+          saveState();
+          renderAssessmentStep();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        } else {
+          renderLanding();
+          setView('landing');
+        }
+      });
+
+      document.getElementById('nextStepBtn').addEventListener('click', () => {
+        const dim = DIMENSIONS[state.currentStep];
+        const missing = dim.questions.some((_, idx) => !state.answers[`${dim.id}_${idx}`]);
+        if (missing) {
+          showToast('နောက်အပိုင်းသို့ မသွားမီ မေးခွန်း ၃ ခုလုံးကို အမှတ်ပေးပါ။', 'alert-circle');
+          return;
+        }
+        if (state.currentStep < DIMENSIONS.length - 1) {
+          state.currentStep++;
+          saveState();
+          renderAssessmentStep();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        } else {
+          setView('report');
+          renderReport();
+        }
+      });
+
+      document.getElementById('sendGmailBtn').addEventListener('click', openGmailCompose);
+      document.getElementById('copyReportBtn').addEventListener('click', copyReportSummary);
+      document.getElementById('printReportBtn').addEventListener('click', () => window.print());
+
+      document.getElementById('openHrSetupBtn').addEventListener('click', () => {
+        document.getElementById('webhookUrlInput').value = getWebhookUrl();
+        document.getElementById('hrSetupModal').classList.remove('hidden');
+        if (window.lucide) lucide.createIcons();
+      });
+      document.getElementById('closeHrModalBtn').addEventListener('click', () => {
+        document.getElementById('hrSetupModal').classList.add('hidden');
+      });
+      document.getElementById('saveWebhookBtn').addEventListener('click', () => {
+        const val = document.getElementById('webhookUrlInput').value.trim();
+        setWebhookUrl(val);
+        document.getElementById('hrSetupModal').classList.add('hidden');
+        if (val) {
+          showToast('Auto-Email URL ကို သိမ်းဆည်းပြီးပါပြီ။', 'check');
+          if (state.view === 'report' && (state.candidateEmail || '').trim()) {
+            state.autoEmailSentForSession = false;
+            tryAutoSendWebhook(computeReportData(), true);
+          }
+        } else {
+          showToast('Auto-Email URL ကို ဖယ်ရှားပြီးပါပြီ။', 'info');
+        }
+      });
+      document.getElementById('clearWebhookBtn').addEventListener('click', () => {
+        document.getElementById('webhookUrlInput').value = '';
+        setWebhookUrl('');
+        document.getElementById('hrSetupModal').classList.add('hidden');
+        showToast('Auto-Email ချိတ်ဆက်မှုကို ဖယ်ရှားပြီးပါပြီ။', 'info');
+      });
+    }
+
+    // ==================== INIT ====================
+    document.addEventListener('DOMContentLoaded', () => {
+      loadState();
+      bindEvents();
+      renderLanding();
+      if (state.view === 'assessment') {
+        setView('assessment');
+        renderAssessmentStep();
+      } else if (state.view === 'report') {
+        setView('report');
+        renderReport();
+      } else {
+        setView('landing');
+      }
+      if (window.lucide) lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
